@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="198" viewBox="0 0 880 198">
+<style>svg{fill:#1f3a2e}text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.h{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}</style>
+<rect x=".5" y=".5" width="879" height="197" rx="14" fill="#f7faf8" stroke="#dde7e1"/>
+
+<text x="36" y="48" font-size="11" fill="#64786d" class="m" letter-spacing="2">SOFTWARE ENGINEER · OPEN SOURCE</text>
+<text x="34" y="98" font-size="44" letter-spacing="-.8"><tspan font-weight="800">Saurabh</tspan><tspan dx="10" font-family="Georgia,'Times New Roman',serif" font-style="italic" fill="#2f7d57">Kumar</tspan></text>
+<rect x="36" y="112" width="46" height="3" rx="1.5" fill="#2f7d57"/>
+<text x="36" y="144" font-size="15.5" fill="#64786d">Full-stack developer and CS undergrad at Newton School of Technology. I build</text><text x="36" y="166" font-size="15.5" fill="#64786d">production web apps and contribute to open-source projects.</text>
+<rect x="692" y="36" width="152" height="28" rx="14" fill="none" stroke="#dde7e1"/><circle cx="710" cy="50" r="4" fill="#22a06b"/><text x="722" y="54.5" font-size="12" fill="#64786d">Open to internships</text>
+</svg>
