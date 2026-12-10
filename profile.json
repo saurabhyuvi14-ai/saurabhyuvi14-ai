@@ -1,0 +1,41 @@
+{
+  "projects": [
+    {
+      "name": "Wise Laundry",
+      "tag": "PRODUCTION",
+      "tagline": "Doorstep laundry platform",
+      "description": "Booking wizard, live order tracking, Razorpay payments, Argon2id auth and encrypted customer data.",
+      "stack": ["React 19", "Express", "MongoDB"],
+      "url": "https://wise-laundry.vercel.app"
+    },
+    {
+      "name": "FixMyArea",
+      "tag": "CODEDAY WINNER",
+      "tagline": "Civic issue tracker",
+      "description": "Citizens report potholes, garbage and broken streetlights; local authorities track every fix.",
+      "stack": ["TypeScript", "JavaScript"],
+      "url": "https://fix-my-area-theta.vercel.app"
+    },
+    {
+      "name": "Cen-Paris",
+      "tag": "TEMPLATE",
+      "tagline": "Cinematic portfolio template",
+      "description": "Parallax hero, clip-path reveals, Ken Burns grids and choreographed scroll animations.",
+      "stack": ["TypeScript", "CSS"],
+      "url": "https://cen-paris.vercel.app"
+    },
+    {
+      "name": "Portfolio",
+      "tag": "3D WEB",
+      "tagline": "My personal site",
+      "description": "Three.js floating shapes, GSAP ScrollTrigger with Lenis smooth scroll and a glass UI.",
+      "stack": ["Three.js", "GSAP", "JS"],
+      "url": "https://portifolio-27fx.vercel.app"
+    }
+  ],
+  "orgLabels": {
+    "openMF": "Mifos Initiative",
+    "openfoodfacts": "Open Food Facts"
+  },
+  "telemetryHideOrgs": ["openfoodfacts"]
+}
