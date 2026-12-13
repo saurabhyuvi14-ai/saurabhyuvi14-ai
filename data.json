@@ -1,15 +1,15 @@
 {
   "user": "saurabhyuvi14-ai",
   "name": "Saurabh Kumar",
-  "total": 111,
+  "total": 113,
   "commits": 52,
-  "prs": 25,
+  "prs": 26,
   "merged": 20,
   "upstreamMerged": 2,
   "repos": 12,
   "stars": 0,
   "streak": {
-    "current": 1,
+    "current": 2,
     "longest": 6
   },
   "orgs": [
@@ -23,6 +23,12 @@
       "name": "arya2004",
       "merged": 1,
       "open": 0,
+      "closed": 0
+    },
+    {
+      "name": "darnitdevorg",
+      "merged": 0,
+      "open": 1,
       "closed": 0
     },
     {
@@ -425,7 +431,7 @@
     3,
     0,
     2,
-    0
+    2
   ],
   "dates": [
     "2025-12-14",
@@ -796,8 +802,8 @@
   ],
   "upstream": {
     "merged": 2,
-    "open": 2,
-    "total": 7
+    "open": 3,
+    "total": 8
   },
   "createdAt": "2025-09-18T12:57:33Z",
   "updated": "2026-12-13"
