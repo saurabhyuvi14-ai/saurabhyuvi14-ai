@@ -1,15 +1,15 @@
 {
   "user": "saurabhyuvi14-ai",
   "name": "Saurabh Kumar",
-  "total": 113,
-  "commits": 52,
+  "total": 115,
+  "commits": 53,
   "prs": 26,
   "merged": 20,
   "upstreamMerged": 2,
-  "repos": 12,
+  "repos": 13,
   "stars": 0,
   "streak": {
-    "current": 0,
+    "current": 1,
     "longest": 6
   },
   "orgs": [
@@ -64,6 +64,16 @@
       "name": "CSS",
       "color": "#663399",
       "pct": 3
+    },
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "pct": 0
+    },
+    {
+      "name": "Shell",
+      "color": "#89e051",
+      "pct": 0
     }
   ],
   "calendar": [
@@ -435,7 +445,7 @@
     0,
     0,
     0,
-    0
+    2
   ],
   "dates": [
     "2025-12-14",
