@@ -1,15 +1,15 @@
 {
   "user": "saurabhyuvi14-ai",
   "name": "Saurabh Kumar",
-  "total": 116,
-  "commits": 53,
+  "total": 131,
+  "commits": 67,
   "prs": 26,
   "merged": 20,
   "upstreamMerged": 2,
-  "repos": 13,
+  "repos": 14,
   "stars": 0,
   "streak": {
-    "current": 1,
+    "current": 2,
     "longest": 6
   },
   "orgs": [
@@ -53,7 +53,7 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "pct": 25.7
+      "pct": 25.6
     },
     {
       "name": "HTML",
@@ -68,7 +68,7 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "pct": 0
+      "pct": 0.1
     },
     {
       "name": "Shell",
@@ -444,7 +444,7 @@
     0,
     0,
     1,
-    0
+    15
   ],
   "dates": [
     "2025-12-21",

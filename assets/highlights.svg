@@ -9,6 +9,6 @@
 <text x="256" y="116" font-size="12" fill="#64786d">PRs in review</text><line x1="440" y1="62" x2="440" y2="118" stroke="#dde7e1"/>
 <text x="476" y="94" font-size="30" font-weight="700" >4</text>
 <text x="476" y="116" font-size="12" fill="#64786d">Open-source orgs</text><line x1="660" y1="62" x2="660" y2="118" stroke="#dde7e1"/>
-<text x="696" y="94" font-size="30" font-weight="700" >116</text>
+<text x="696" y="94" font-size="30" font-weight="700" >131</text>
 <text x="696" y="116" font-size="12" fill="#64786d">Contributions, 1 yr</text>
 </svg>
